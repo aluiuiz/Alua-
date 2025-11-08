@@ -1,0 +1,75 @@
+﻿/* Бет жалпы стильдері */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #F3E8FF; /* ашық лавандовый фон */
+    margin: 0;
+    padding: 0;
+    color: #4B0082; /* қою фиолет мәтін түсі */
+}
+
+/* Header стилі */
+header {
+    background: linear-gradient(90deg, #8A2BE2, #DA70D6); /* фиолет → лавандовый градиент */
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2); /* жеңіл көлеңке */
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+    /* Header ішіндегі сурет */
+    header img {
+        height: 70px;
+        vertical-align: middle;
+        margin-right: 15px;
+        border-radius: 10px;
+        border: 2px solid white;
+    }
+
+/* Навигация */
+nav {
+    margin-top: 15px;
+}
+
+    nav a {
+        color: #ffffff;
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 18px;
+        transition: all 0.3s ease;
+    }
+
+        nav a:hover {
+            color: #E6E6FA; /* ашық лаванда */
+            text-decoration: underline;
+            transform: scale(1.1); /* кішкене үлкейту эффекты */
+        }
+
+/* Бет ішіндегі контейнерлер / контент үшін */
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #FAF0FF; /* жеңіл лавандовый фон */
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* H1 тақырып */
+h1 {
+    font-size: 48px;
+    margin: 10px 0;
+    letter-spacing: 2px;
+}
+
+/* Беттердегі сілтемелердің жалпы стилі */
+a {
+    color: #8A2BE2;
+    transition: color 0.3s ease;
+}
+
+    a:hover {
+        color: #DA70D6;
+    }
